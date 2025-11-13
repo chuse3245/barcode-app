@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/barcode-app/static/css/main.56552e12.css",
+    "main.js": "/barcode-app/static/js/main.c7de07a2.js",
+    "static/js/977.ff6291e2.chunk.js": "/barcode-app/static/js/977.ff6291e2.chunk.js",
+    "static/js/455.1fd46075.chunk.js": "/barcode-app/static/js/455.1fd46075.chunk.js",
+    "static/js/453.cfd59cba.chunk.js": "/barcode-app/static/js/453.cfd59cba.chunk.js",
+    "index.html": "/barcode-app/index.html",
+    "main.56552e12.css.map": "/barcode-app/static/css/main.56552e12.css.map",
+    "main.c7de07a2.js.map": "/barcode-app/static/js/main.c7de07a2.js.map",
+    "977.ff6291e2.chunk.js.map": "/barcode-app/static/js/977.ff6291e2.chunk.js.map",
+    "455.1fd46075.chunk.js.map": "/barcode-app/static/js/455.1fd46075.chunk.js.map",
+    "453.cfd59cba.chunk.js.map": "/barcode-app/static/js/453.cfd59cba.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56552e12.css",
+    "static/js/main.c7de07a2.js"
+  ]
+}
